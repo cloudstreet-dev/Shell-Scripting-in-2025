@@ -96,6 +96,18 @@
 - Secure coding practices
 - Secrets management in scripts
 
+**Chapter 18: Testing and Quality Assurance**
+- Unit testing shell scripts with bats
+- Integration testing strategies
+- Code coverage and quality metrics
+- Continuous testing in CI/CD pipelines
+
+**Chapter 19: CLI Coding Tools - AI in Your Terminal**
+- Claude Code: Anthropic's CLI assistant
+- GitHub Copilot CLI
+- Other AI-powered terminal tools
+- The future of AI-assisted shell scripting
+
 ### Appendices
 
 **Appendix A: The POSIX Standard Reference**

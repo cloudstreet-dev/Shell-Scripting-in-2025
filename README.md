@@ -43,6 +43,7 @@ Written with humor but grounded in practical expertise, this guide ensures you'l
 15. [DevOps and Shell Scripting](15-devops-and-shell-scripting.md)
 16. [Data Engineering with Shells](16-data-engineering-with-shells.md)
 17. [Security and Shell Scripts](17-security-and-shell-scripts.md)
+18. [Testing and Quality Assurance](18-testing-and-quality-assurance.md)
 
 ### Part V: The Future
 19. [CLI Coding Tools - AI in Your Terminal](19-cli-coding-tools-ai-in-terminal.md)
